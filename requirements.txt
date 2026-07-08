@@ -1,6 +1,5 @@
 deepagents 
 langchain-openai
-langchain-community
 
 python-dotenv
 
