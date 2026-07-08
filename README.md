@@ -62,3 +62,7 @@
    - `LANGSMITH_PROJECT` — 项目名称(需要创建一个proj)
 
    完整示例见 `codes/2. 使用langsmith观测完整流程/main.py`。
+
+## 推荐内容
+
+本课程基于 [DeepAgents 实战教程](https://datawhalechina.github.io/deepagents-in-action/)，B 站有同步课程视频（UP 主：沧海九粟）。
